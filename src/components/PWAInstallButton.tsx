@@ -27,9 +27,9 @@ export function PWAInstallGuideModal({ isOpen, onClose, isIOS }: PWAInstallModal
           <div className="flex items-center gap-3.5">
             <img
               src="/pwa-192x192.png"
-              alt="Yaqoot App Icon"
+              alt="Yaqoot App Official Crowned Wolf Icon"
               referrerPolicy="no-referrer"
-              className="w-14 h-14 rounded-2xl border border-border shadow-sm bg-white object-contain p-1"
+              className="w-14 h-14 rounded-2xl border border-slate-700/70 shadow-sm bg-[#0B1220] object-cover"
             />
             <div>
               <h3 className="font-display text-lg font-bold text-foreground">

@@ -1,6 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
-  <rect width="512" height="512" rx="112" fill="#0F172A"/>
-  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#2563EB" stroke-opacity="0.35" stroke-width="6"/>
-  <path d="M132 152H184L236 254L288 152H340L260 296V376H212V296L132 152Z" fill="#FFFFFF"/>
-  <path d="M294 242C312 222 332 214 352 214C376 214 392 228 392 258V376H348V266C348 254 342 248 332 248C322 248 312 256 306 268V376H264V242H294Z" fill="#3B82F6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Yaqoot Nawab Crowned Wolf Icon">
+  <defs>
+    <linearGradient id="fi-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#070C17"/>
+    </linearGradient>
+    <linearGradient id="fi-blue" x1="32" y1="16" x2="96" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="fi-silver" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#fi-bg)"/>
+  <path d="M41 44L35 26L50 35L64 18L78 35L93 26L87 44H41Z" fill="url(#fi-silver)"/>
+  <path d="M64 25L68.5 32.5L64 40L59.5 32.5L64 25Z" fill="url(#fi-blue)"/>
+  <path d="M35 47L26 35L30 56L22 68L31 74L27 83L40 94L64 111L88 94L101 83L97 74L106 68L98 56L102 35L93 47L78 49L64 56L50 49L35 47Z" fill="#111D35" stroke="url(#fi-silver)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M64 56L54 63L64 80L74 63L64 56Z" fill="url(#fi-blue)"/>
+  <path d="M48 64L59 68L57 88L42 82L48 64Z" fill="url(#fi-silver)"/>
+  <path d="M80 64L69 68L71 88L86 82L80 64Z" fill="url(#fi-silver)"/>
+  <path d="M56 76L64 79L72 76L68 95L64 98L60 95L56 76Z" fill="#F8FAFC"/>
+  <path d="M47 62L56 66L50 68L45 64L47 62Z" fill="#3B82F6"/>
+  <path d="M81 62L72 66L78 68L83 64L81 62Z" fill="#3B82F6"/>
+  <path d="M59 87H69L64 93L59 87Z" fill="#0F172A"/>
 </svg>

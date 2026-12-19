@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Sun, Moon, FileText } from 'lucide-react';
 import { useTheme } from '../contexts/ThemeContext';
-import { IDENTITY_TELEMETRY } from '../data/portfolioData';
+import { BrandLogo } from './BrandLogo';
 
 interface NavigationProps {
   onOpenResume: () => void;
@@ -10,10 +10,10 @@ interface NavigationProps {
 
 const navLinks = [
   { name: 'About', href: '#about' },
+  { name: 'Expertise', href: '#expertise' },
   { name: 'Projects', href: '#projects' },
+  { name: 'Innovations', href: '#innovations' },
   { name: 'Books', href: '#bookshelf' },
-  { name: 'Research', href: '#research' },
-  { name: 'Experience', href: '#trajectory' },
   { name: 'Contact', href: '#contact' },
 ];
 
@@ -70,17 +70,10 @@ export default function Navigation({ onOpenResume }: NavigationProps) {
                 e.preventDefault();
                 scrollToSection('#overview');
               }}
-              className="flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
+              className="whitespace-nowrap shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xl"
+              aria-label="Yaqoot Nawab — Back to top"
             >
-              <img
-                src={IDENTITY_TELEMETRY.logoImage}
-                alt="Yaqoot Nawab Logo"
-                referrerPolicy="no-referrer"
-                className="w-8 h-8 rounded-lg object-contain bg-white border border-border/70 p-0.5 transition-transform duration-200 group-hover:scale-105"
-              />
-              <span className="font-display font-bold text-lg tracking-tight text-foreground">
-                Yaqoot Nawab
-              </span>
+              <BrandLogo variant="horizontal" size="sm" className="transition-transform duration-200 group-hover:scale-[1.02]" />
             </a>
 
             {/* Zone 2: Clean Single-Line Navigation Links with Animated Active Indicator */}
@@ -170,15 +163,7 @@ export default function Navigation({ onOpenResume }: NavigationProps) {
             >
               <div>
                 <div className="flex items-center justify-between pb-5 border-b border-border mb-6">
-                  <div className="flex items-center gap-2.5">
-                    <img
-                      src={IDENTITY_TELEMETRY.logoImage}
-                      alt="Yaqoot Nawab Logo"
-                      referrerPolicy="no-referrer"
-                      className="w-8 h-8 rounded-lg bg-white p-0.5 border border-border object-contain"
-                    />
-                    <span className="font-display font-bold text-base">Yaqoot Nawab</span>
-                  </div>
+                  <BrandLogo variant="horizontal" size="sm" />
                   <button
                     onClick={() => setIsMobileMenuOpen(false)}
                     className="p-1.5 rounded-lg hover:bg-muted text-muted-foreground"

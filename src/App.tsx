@@ -4,7 +4,9 @@ import { ThemeProvider } from './contexts/ThemeContext';
 import Navigation from './components/Navigation';
 import Hero from './sections/Hero';
 import About from './sections/About';
+import ExpertiseVisuals from './sections/ExpertiseVisuals';
 import Projects from './sections/Projects';
+import Innovations from './sections/Innovations';
 import Bookshelf from './sections/Bookshelf';
 import Research from './sections/Research';
 import Skills from './sections/Skills';
@@ -67,7 +69,9 @@ function App() {
                 />
 
                 <About />
+                <ExpertiseVisuals />
                 <Projects onSelectProject={(p) => setSelectedProject(p)} />
+                <Innovations />
                 <Bookshelf onSelectBook={(b) => setSelectedBook(b)} />
                 <Research
                   onOpenYuie={() => setIsYuieOpen(true)}

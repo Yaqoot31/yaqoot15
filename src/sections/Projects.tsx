@@ -207,6 +207,10 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
             );
           })}
         </div>
+
+        <p className="text-xs text-muted-foreground text-center pt-2">
+          Note: Project thumbnails represent unique illustrative interface visualizations tailored to each engagement&apos;s domain and architecture. Each card maintains its own distinct visual composition.
+        </p>
       </div>
     </section>
   );

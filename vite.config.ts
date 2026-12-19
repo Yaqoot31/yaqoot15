@@ -20,6 +20,11 @@ export default defineConfig({
         'pwa-192x192.png',
         'pwa-512x512.png',
         'pwa-maskable-512x512.png',
+        'assets/branding/primary-logo.png',
+        'assets/branding/primary-logo.svg',
+        'assets/branding/logo-light.svg',
+        'assets/branding/logo-dark.svg',
+        'assets/branding/logo-mono.svg',
       ],
       manifest: {
         id: '/',
@@ -97,6 +102,7 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     port: 3000,
+    allowedHosts: true,
   },
   resolve: {
     alias: {

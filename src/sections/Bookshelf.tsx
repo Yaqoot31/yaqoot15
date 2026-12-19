@@ -47,13 +47,14 @@ export default function Bookshelf({ onSelectBook }: BookshelfProps) {
               <StaggerItem key={book.volume} className="h-full">
                 <div className="intl-card h-full flex flex-col justify-between overflow-hidden hover:-translate-y-1.5 group">
                   <div>
-                    {/* Book Cover Stage */}
+                    {/* 3D Editorial Book Cover Stage */}
                     <div
                       onClick={() => onSelectBook(book)}
-                      className="relative cursor-pointer bg-muted/40 p-6 sm:p-8 flex items-center justify-center border-b border-border overflow-hidden"
+                      className="relative cursor-pointer bg-gradient-to-b from-muted/35 via-muted/55 to-muted/80 p-7 sm:p-9 flex items-center justify-center border-b border-border overflow-hidden [perspective:900px]"
                     >
-                      <div className="relative w-44 sm:w-48 aspect-[3/4] rounded-r-lg rounded-l-xs overflow-hidden shadow-[0_16px_34px_-8px_rgba(15,23,42,0.35)] transition-all duration-500 group-hover:-translate-y-1 group-hover:rotate-1">
-                        <div className="absolute left-0 top-0 bottom-0 w-3 bg-gradient-to-r from-black/45 via-white/15 to-transparent z-10 pointer-events-none" />
+                      <div className="relative w-44 sm:w-48 aspect-[3/4] rounded-r-lg rounded-l-[2px] overflow-hidden shadow-[-10px_18px_36px_-10px_rgba(15,23,42,0.45)] transition-all duration-500 ease-out group-hover:-translate-y-2 group-hover:[transform:rotateY(-8deg)_rotateX(3deg)]">
+                        <div className="absolute left-0 top-0 bottom-0 w-3.5 bg-gradient-to-r from-black/55 via-white/20 to-transparent z-10 pointer-events-none" />
+                        <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.06] to-white/15 z-10 pointer-events-none" />
 
                         {!hasError ? (
                           <img

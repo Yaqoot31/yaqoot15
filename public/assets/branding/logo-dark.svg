@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none" role="img" aria-label="Yaqoot Nawab Logo Dark">
+  <defs>
+    <linearGradient id="d-blue" x1="12" y1="8" x2="68" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="d-silver" x1="10" y1="10" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="68" height="68" rx="16" fill="#0B1220" stroke="#334155" stroke-width="1.5"/>
+  <path d="M27 28L24 18L32 23L40 14L48 23L56 18L53 28H27Z" fill="url(#d-silver)"/>
+  <path d="M40 18L42.5 22L40 26L37.5 22L40 18Z" fill="url(#d-blue)"/>
+  <path d="M24 30L20 24L22 36L18 42L24 46L22 52L29 57L40 65L51 57L58 52L56 46L62 42L58 36L60 24L56 30L47 32L40 35L33 32L24 30Z" fill="#111D35" stroke="url(#d-silver)" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M40 35L34 40L40 49L46 40L40 35Z" fill="url(#d-blue)"/>
+  <path d="M31 41L38 44L36 53L28 50L31 41Z" fill="#F8FAFC"/>
+  <path d="M49 41L42 44L44 53L52 50L49 41Z" fill="#F8FAFC"/>
+  <path d="M37 52H43L40 56L37 52Z" fill="#0B1220"/>
+  <text x="90" y="38" fill="#F8FAFC" font-family="Outfit, Plus Jakarta Sans, system-ui, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.03em">YAQOOT NAWAB</text>
+  <text x="91" y="57" fill="#60A5FA" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.16em">IT PM · TECH LEAD · AI ARCHITECT</text>
+</svg>

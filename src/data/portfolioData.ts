@@ -85,7 +85,7 @@ export const IDENTITY_TELEMETRY = {
   freelancer: "https://www.freelancer.com/u/yaqootnawab",
   resumePath: "/Yaqoot_Nawab_Resume.pdf",
   dpImage: "/profile_dp.png",
-  logoImage: "/logo_yn.png",
+  logoImage: "/assets/branding/primary-logo.png",
 };
 
 export const RECOGNITION = {

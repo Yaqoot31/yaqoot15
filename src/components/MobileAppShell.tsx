@@ -83,7 +83,7 @@ const SCREEN_TITLES: Record<MobileScreenId, string> = {
   contact: 'Executive Inquiry',
 };
 
-const WELCOME_BANNER_SRC = '/assets/images/welcome_executive_studio_1795005629036.jpg';
+const WELCOME_BANNER_SRC = '/assets/hero/executive-technology-hero.jpg';
 
 export function MobileAppShell({
   onSelectProject,
@@ -294,9 +294,9 @@ export function MobileAppShell({
           ) : (
             <img
               src="/pwa-192x192.png"
-              alt="Yaqoot App Icon"
+              alt="Yaqoot App Official Crowned Wolf Icon"
               referrerPolicy="no-referrer"
-              className="w-8 h-8 rounded-xl border border-border bg-white object-contain p-0.5 shadow-xs shrink-0"
+              className="w-8 h-8 rounded-xl border border-slate-700/70 bg-[#0B1220] object-cover shadow-xs shrink-0"
             />
           )}
 
@@ -687,9 +687,9 @@ export function MobileAppShell({
                 <div className="flex items-center gap-3">
                   <img
                     src="/pwa-192x192.png"
-                    alt="Yaqoot App"
+                    alt="Yaqoot App Official Crowned Wolf Icon"
                     referrerPolicy="no-referrer"
-                    className="w-10 h-10 rounded-xl border border-border bg-white object-contain p-0.5 shadow-xs"
+                    className="w-10 h-10 rounded-xl border border-slate-700/70 bg-[#0B1220] object-cover shadow-xs"
                   />
                   <div>
                     <div className="font-display text-base font-bold text-foreground leading-tight">

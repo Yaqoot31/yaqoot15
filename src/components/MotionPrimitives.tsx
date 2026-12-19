@@ -1,5 +1,5 @@
-import type { ReactNode } from 'react';
-import { motion, useScroll, useSpring } from 'framer-motion';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { motion, useInView, useScroll, useSpring } from 'framer-motion';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
@@ -110,5 +110,55 @@ export function MarqueeRibbon({ items }: { items: string[] }) {
         ))}
       </div>
     </div>
+  );
+}
+
+export function AnimatedCounter({
+  value,
+  suffix = '',
+  prefix = '',
+  className = '',
+}: {
+  value: number;
+  suffix?: string;
+  prefix?: string;
+  className?: string;
+}) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true, amount: 0.3 });
+  const [display, setDisplay] = useState(value);
+
+  useEffect(() => {
+    if (!inView) return;
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      return;
+    }
+
+    const duration = 900;
+    const start = performance.now();
+    let frame = 0;
+
+    const tick = (now: number) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      setDisplay(Math.round(eased * value));
+      if (progress < 1) {
+        frame = requestAnimationFrame(tick);
+      }
+    };
+
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [inView, value]);
+
+  return (
+    <span ref={ref} className={`tabular-nums ${className}`}>
+      {prefix}
+      {display}
+      {suffix}
+    </span>
   );
 }

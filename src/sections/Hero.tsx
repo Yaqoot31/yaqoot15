@@ -2,13 +2,15 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, FileText, Globe, Award, Play, Pause, Layers } from 'lucide-react';
 import { IDENTITY_TELEMETRY } from '../data/portfolioData';
+import { AnimatedCounter } from '../components/MotionPrimitives';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface HeroProps {
   onOpenResume: () => void;
 }
 
 const EASE = [0.16, 1, 0.3, 1] as const;
-const WELCOME_BANNER_SRC = '/assets/images/welcome_executive_studio_1795005629036.jpg';
+const WELCOME_BANNER_SRC = '/assets/hero/executive-technology-hero.jpg';
 
 export default function Hero({ onOpenResume }: HeroProps) {
   const [isMotionPlaying, setIsMotionPlaying] = useState(true);
@@ -47,12 +49,15 @@ export default function Hero({ onOpenResume }: HeroProps) {
               transition={{ duration: 0.5, delay: 0.08, ease: EASE }}
               className="space-y-2.5"
             >
-              <h1
-                className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground leading-[1.06]"
-                style={{ textWrap: 'balance' }}
-              >
-                Yaqoot Nawab
-              </h1>
+              <div className="flex items-center gap-3.5">
+                <BrandLogo variant="icon" size="lg" />
+                <h1
+                  className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground leading-[1.06]"
+                  style={{ textWrap: 'balance' }}
+                >
+                  Yaqoot Nawab
+                </h1>
+              </div>
               <p className="text-xl sm:text-2xl font-display font-semibold text-accent tracking-tight">
                 Senior IT Project Manager · Tech Lead · AI Architect
               </p>
@@ -293,7 +298,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
         >
           <div className="intl-card p-5 hover:-translate-y-1">
             <div className="text-2xl sm:text-3xl font-display font-bold font-mono text-foreground tabular-nums">
-              25+
+              <AnimatedCounter value={25} suffix="+" />
             </div>
             <div className="text-xs font-semibold text-accent mt-1">
               End-to-End Deliveries
@@ -305,7 +310,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
 
           <div className="intl-card p-5 hover:-translate-y-1">
             <div className="text-2xl sm:text-3xl font-display font-bold font-mono text-foreground tabular-nums">
-              9
+              <AnimatedCounter value={9} />
             </div>
             <div className="text-xs font-semibold text-accent mt-1">
               Global Companies
@@ -317,7 +322,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
 
           <div className="intl-card p-5 hover:-translate-y-1">
             <div className="text-2xl sm:text-3xl font-display font-bold font-mono text-foreground tabular-nums">
-              5
+              <AnimatedCounter value={5} />
             </div>
             <div className="text-xs font-semibold text-accent mt-1">
               Published Books
@@ -329,7 +334,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
 
           <div className="intl-card p-5 hover:-translate-y-1">
             <div className="text-2xl sm:text-3xl font-display font-bold font-mono text-brand-emerald tabular-nums">
-              25–35%
+              <AnimatedCounter value={25} />–<AnimatedCounter value={35} suffix="%" />
             </div>
             <div className="text-xs font-semibold text-brand-emerald mt-1">
               Defect Reduction

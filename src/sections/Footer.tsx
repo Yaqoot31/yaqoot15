@@ -1,5 +1,6 @@
-import { ArrowUp, FileText, Mail, MessageSquare, ExternalLink, Award, Globe, BookOpen, ShieldCheck } from 'lucide-react';
+import { ArrowUp, FileText, Mail, MessageSquare, ExternalLink, Award, Globe, BookOpen, ShieldCheck, Download } from 'lucide-react';
 import { IDENTITY_TELEMETRY, RECOGNITION } from '../data/portfolioData';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface FooterProps {
   onOpenResume: () => void;
@@ -24,12 +25,7 @@ export default function Footer({ onOpenResume }: FooterProps) {
         {/* Top Executive Identity Strip */}
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-10 border-b border-border/70">
           <div className="flex items-center gap-4">
-            <img
-              src={IDENTITY_TELEMETRY.logoImage}
-              alt="Yaqoot Nawab Brand Logo"
-              referrerPolicy="no-referrer"
-              className="w-12 h-12 rounded-xl object-contain bg-white border border-border p-1 shadow-xs"
-            />
+            <BrandLogo variant="icon" size="lg" />
             <div>
               <div className="flex flex-wrap items-center gap-3">
                 <span className="font-display font-bold text-xl sm:text-2xl text-foreground tracking-tight">
@@ -254,6 +250,63 @@ export default function Footer({ onOpenResume }: FooterProps) {
                 Freelancer
               </a>
             </div>
+          </div>
+        </div>
+
+        {/* Official Brand Identity Kit Preview */}
+        <div className="pt-8 border-t border-border/70">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <div className="text-xs font-semibold text-accent">Official Brand Identity Suite</div>
+              <p className="text-xs text-muted-foreground">
+                Crowned Wolf emblem variants tailored for light, dark, and print executive materials.
+              </p>
+            </div>
+            <span className="text-[11px] text-muted-foreground">Royal Blue · Metallic Silver · Deep Navy</span>
+          </div>
+
+          <div className="grid sm:grid-cols-3 gap-4">
+            <a
+              href="/assets/branding/logo-light.svg"
+              download="yaqoot-nawab-logo-light.svg"
+              className="group p-4 rounded-xl bg-white border border-slate-200 flex items-center justify-between gap-3 hover:border-accent transition-colors"
+            >
+              <img
+                src="/assets/branding/logo-light.svg"
+                alt="Yaqoot Nawab Light Background Logo"
+                referrerPolicy="no-referrer"
+                className="h-9 w-auto object-contain"
+              />
+              <Download className="w-4 h-4 text-slate-400 group-hover:text-accent shrink-0" />
+            </a>
+
+            <a
+              href="/assets/branding/logo-dark.svg"
+              download="yaqoot-nawab-logo-dark.svg"
+              className="group p-4 rounded-xl bg-[#0B1220] border border-slate-800 flex items-center justify-between gap-3 hover:border-blue-400 transition-colors"
+            >
+              <img
+                src="/assets/branding/logo-dark.svg"
+                alt="Yaqoot Nawab Dark Background Logo"
+                referrerPolicy="no-referrer"
+                className="h-9 w-auto object-contain"
+              />
+              <Download className="w-4 h-4 text-slate-400 group-hover:text-blue-400 shrink-0" />
+            </a>
+
+            <a
+              href="/assets/branding/logo-mono.svg"
+              download="yaqoot-nawab-logo-mono.svg"
+              className="group p-4 rounded-xl bg-slate-100 border border-slate-300 flex items-center justify-between gap-3 hover:border-slate-600 transition-colors"
+            >
+              <img
+                src="/assets/branding/logo-mono.svg"
+                alt="Yaqoot Nawab Monochrome Logo"
+                referrerPolicy="no-referrer"
+                className="h-9 w-auto object-contain"
+              />
+              <Download className="w-4 h-4 text-slate-500 group-hover:text-slate-900 shrink-0" />
+            </a>
           </div>
         </div>
 
